@@ -90,7 +90,7 @@ bypass-tun=10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12
 大陆网址=select, 香港手动策略, 台湾手动策略, 美国手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 香港自动策略, 台湾自动策略, 美国自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, DIRECT, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/CN_02.png
 # --------------------------------
 # 兜底策略后备
-兜底后备策略=fallback, 美国自动场景, 香港自动场景, 台湾自动场景, 日本自动场景, 韩国自动场景, 新国自动场景, interval=60, max-timeout=2000, img-url=https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
+兜底后备策略=select, 美国自动场景, 香港自动场景, 台湾自动场景, 日本自动场景, 韩国自动场景, 新国自动场景, 美国手动场景, 香港手动场景, 台湾手动场景, 日本手动场景, 韩国手动场景, 新国手动场景, img-url=https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
 
 [Rule]
 # 当配置文件中没有任何有效策略组时，Loon将使用内置的PROXY策略组
