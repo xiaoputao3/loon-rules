@@ -124,6 +124,24 @@ DOMAIN-SUFFIX, cursor.com, 人工智能
 DOMAIN, api2.cursor.sh, 人工智能
 DOMAIN-SUFFIX, windsurf.com, 人工智能
 DOMAIN-SUFFIX, codeium.com, 人工智能
+# 美国AI核心域名补全（本地规则优先于远程AI.lsr，归人工智能组管）
+DOMAIN-SUFFIX, chatgpt.com, 人工智能
+DOMAIN-SUFFIX, openai.com, 人工智能
+DOMAIN-SUFFIX, oaistatic.com, 人工智能
+DOMAIN-SUFFIX, oaiusercontent.com, 人工智能
+DOMAIN-SUFFIX, sora.com, 人工智能
+DOMAIN-SUFFIX, claude.ai, 人工智能
+DOMAIN-SUFFIX, anthropic.com, 人工智能
+DOMAIN-SUFFIX, claudeusercontent.com, 人工智能
+DOMAIN, gemini.google.com, 人工智能
+DOMAIN, aistudio.google.com, 人工智能
+DOMAIN-SUFFIX, grok.com, 人工智能
+DOMAIN-SUFFIX, x.ai, 人工智能
+DOMAIN-SUFFIX, perplexity.ai, 人工智能
+DOMAIN-SUFFIX, pplx.ai, 人工智能
+DOMAIN-SUFFIX, copilot.microsoft.com, 人工智能
+DOMAIN-SUFFIX, copilot.com, 人工智能
+DOMAIN-SUFFIX, huggingface.co, 人工智能
 FINAL, 兜底后备策略
 
 [Remote Rule]
