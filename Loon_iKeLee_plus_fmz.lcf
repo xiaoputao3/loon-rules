@@ -25,8 +25,8 @@ disconnect-on-policy-change=false
 internet-test-url=http://connectivitycheck.platform.hicloud.com/generate_204
 proxy-test-url=http://www.gstatic.com/generate_204
 resource-parser=https://raw.githubusercontent.com/sub-store-org/Sub-Store/release/sub-store-parser.loon.min.js
-geoip-url=https://geodata.kelee.one/Country-Masaiki.mmdb
-ipasn-url=https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb
+geoip-url=https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+ipasn-url=https://raw.githubusercontent.com/Loyalsoldier/geoip/release/GeoLite2-ASN.mmdb
 skip-proxy=192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, localhost, *.local, e.crashlynatics.com
 bypass-tun=10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 255.255.255.255/32
 
@@ -128,12 +128,11 @@ DOMAIN-SUFFIX, huggingface.co, 人工智能
 FINAL, 兜底后备策略
 
 [Remote Rule]
-https://kelee.one/Tool/Loon/Lsr/TikTok.lsr, policy=费城链, tag=TikTok, enabled=true
-https://kelee.one/Tool/Loon/Lsr/AI.lsr, policy=人工智能, tag=AI, enabled=true
+https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/TikTok.lsr, policy=费城链, tag=TikTok, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/AI.list, policy=人工智能, tag=AI补全, enabled=true
-https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr, policy=全球手动策略, tag=Speedtest Intl, enabled=true
-https://rule.kelee.one/Loon/Netflix.lsr, policy=新国手动策略, tag=Netflix, enabled=true
-https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
+https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/SpeedtestInternational.lsr, policy=全球手动策略, tag=Speedtest Intl, enabled=true
+https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/Netflix.lsr, policy=新国手动策略, tag=Netflix, enabled=true
+https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
 https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/rejectAd.list, policy=REJECT, tag=广告拦截合集-规则@奶思, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/WeChat/WeChat.list, policy=微信消息, tag=WeChat@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Weibo/Weibo.list, policy=微博服务, tag=Weibo@bm7, enabled=true
@@ -157,7 +156,7 @@ https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/RedBook.list, policy=�
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Twitter/Twitter.list, policy=美国自动策略, tag=Twitter@bm7, enabled=true
 https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/AppleAll.list, policy=苹果服务, tag=苹果服务@奶思, enabled=true
 https://raw.githubusercontent.com/RikkaSaiko1/clash_config/main/rules/cue.list, policy=人工智能, tag=Cue/Manus, enabled=true
-https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
+https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
 
