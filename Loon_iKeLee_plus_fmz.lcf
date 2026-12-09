@@ -88,7 +88,7 @@ Line=select, 香港自动策略, 费城链, 香港手动策略, 台湾手动策�
 Soul=select, 台湾自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Soul.png
 Talkatone=select, 美国自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Talkatone.png
 小红书=select, DIRECT, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png
-X=select, 美国自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
+X=select, 美国自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png
 # --------------------------------
 # 兜底策略后备
 兜底后备策略=select, 费城链, 美国自动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国手动策略, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, img-url=https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
