@@ -12,7 +12,8 @@
 
 - `Loon_iKeLee_plus_fmz.lcf` — 合并版 Loon 配置：iKeLee 自动分流 + fmz200 服务分流 + Muse / Meta AI 等补全的 AI 规则。导入会覆盖原配置，先备份；`[Proxy]` / `[Remote Proxy]` 仍需自行加节点订阅。
 - `rules/my.list` — 自托管规则：Cue / Manus（8 条）+ Muse / Meta AI（7 条）。在 Loon `[Remote Rule]` 里引用，策略写 `人工智能`（或你自己的 AI 策略组名）。
-- `rules/AI.list` — AI 分流合集（fmz200 原版 + 补全）：ChatGPT、Claude、Gemini、Meta AI / Muse、Midjourney、Poe、Cursor 等；国产 AI（DeepSeek、Kimi、千问、豆包等）默认注释，国内直连更快，人在海外或想走代理时再去掉 `#`。
+- `rules/AI.list` — 国外 AI（ChatGPT、Claude、Gemini、Groq、Ollama 等）以及中国公司的国际站。两个配置用远程规则 `policy=人工智能` 引用它。大陆 AI 不写在这个文件里。
+- 大陆 AI（DeepSeek、Kimi 中国站、通义、豆包、智谱中国站、MiniMax 中国站、文心、元宝、星火、可灵中国站、海螺、阶跃中国站、硅基流动中国站、Trae 国内版）写在两个配置的本地 `[Rule]`，策略 `DIRECT`。
 
 ## Loon 引用（仓库私有，需在 Loon 里登录 GitHub 账号才能拉取 Raw）
 
