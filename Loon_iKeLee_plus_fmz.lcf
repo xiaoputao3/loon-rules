@@ -236,7 +236,7 @@ DOMAIN-SUFFIX, volcengine.com, DIRECT
 FINAL, Final
 
 [Remote Rule]
-https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list, policy=REJECT, tag=广告拦截-AdRules, enabled=true
+https://adrules.top/adrules.list, policy=REJECT, tag=广告拦截-AdRules, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/AI.list, policy=AI, tag=AI补全, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/SpeedtestInternational.lsr, policy=Speedtest, tag=Speedtest Intl, enabled=true
