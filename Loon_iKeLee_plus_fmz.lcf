@@ -49,21 +49,21 @@ bypass-tun=10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12
 费城链 = 🇺🇸 美国,费城,udp=true
 
 [Proxy Group]
-🇭🇰 香港=select, 香港节点, 🇭🇰 香港·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+🇭🇰 香港=select, 🇭🇰 香港 01, 香港节点, 🇭🇰 香港·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
 🇭🇰 香港·自动=url-test, 香港节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🇺🇸 美国=select, 美国节点, 🇺🇸 美国·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+🇺🇸 美国=select, 🇺🇸 USA Seattle 02, USA Seattle 02, 美国节点, 🇺🇸 美国·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
 🇺🇸 美国·自动=url-test, 美国节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🇯🇵 日本=select, 日本节点, 🇯🇵 日本·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+🇯🇵 日本=select, 🇯🇵 日本·自动, 日本节点, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
 🇯🇵 日本·自动=url-test, 日本节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🇸🇬 新加坡=select, 新国节点, 🇸🇬 新加坡·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
+🇸🇬 新加坡=select, 🇸🇬 新加坡·自动, 新国节点, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
 🇸🇬 新加坡·自动=url-test, 新国节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🇨🇳 台湾=select, 台湾节点, 🇨🇳 台湾·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
+🇨🇳 台湾=select, 🇨🇳 台湾·自动, 台湾节点, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
 🇨🇳 台湾·自动=url-test, 台湾节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🇰🇷 韩国=select, 韩国节点, 🇰🇷 韩国·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
+🇰🇷 韩国=select, 🇰🇷 韩国·自动, 韩国节点, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
 🇰🇷 韩国·自动=url-test, 韩国节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🇪🇺 欧洲=select, 欧洲节点, 🇪🇺 欧洲·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/European_Union.png
+🇪🇺 欧洲=select, 🇪🇺 欧洲·自动, 欧洲节点, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/European_Union.png
 🇪🇺 欧洲·自动=url-test, 欧洲节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
-🌍 其他=select, 其他节点, 🌍 其他·自动, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
+🌍 其他=select, 🌍 其他·自动, 其他节点, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
 🌍 其他·自动=url-test, 其他节点, interval=60, tolerance=50, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
 🌐 Proxies=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇭🇰 香港, 🇺🇸 美国, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, 🇪🇺 欧洲, 🌍 其他, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png
 AI=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png
@@ -79,7 +79,7 @@ Bilibili=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·�
 Apple=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
 TikTok=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
 Github=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png
-X=select, 🇺🇸 美国·自动, 费城链, 🇭🇰 香港·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png
+X=select, 费城链, 🇺🇸 美国·自动, 🇭🇰 香港·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png
 Line=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Line.png
 Soul=select, 🇨🇳 台湾·自动, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Soul.png
 Talkatone=select, 🇺🇸 美国·自动, 费城链, 🇭🇰 香港·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇨🇳 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇨🇳 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Talkatone.png
