@@ -42,57 +42,51 @@ bypass-tun=10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12
 新国节点=NameRegex, FilterKey="^(?=.*((?i)🇸🇬|新加坡|狮|(\b(SG|SGP|Singapore)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
 美国节点=NameRegex, FilterKey="^(?=.*((?i)🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|USA|United States)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$"
 游戏节点=NameRegex, FilterKey="^(?=.*((?i)游戏|🎮|(\b(GAME)(\d+)?\b)))(?!.*((?i)回国|校园)).*$"
-全球节点=NameRegex, FilterKey="^(?=.*(.))(?!.*((?i)群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|超时|收藏|福利|邀请|好友|失联|(\b(USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author|Traffic)(\d+)?\b|(\d{4}-\d{2}-\d{2}|\dG)))).*$"
+其他节点=NameRegex, FilterKey="^(?=.*.)(?!.*((?i)🇭🇰|香港|🇹🇼|台湾|🇯🇵|日本|东京|大阪|🇰🇷|韩国|首尔|🇸🇬|新加坡|狮城|🇺🇸|美国|波特兰|达拉斯|洛杉矶|西雅图|芝加哥|圣何塞|🇪🇺|欧洲|英国|德国|法国|荷兰|意大利|西班牙|瑞士|瑞典|波兰|爱尔兰|伦敦|法兰克福|巴黎))(?!.*((?i)群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|超时|收藏|福利|好友|失联|(\b(USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author|Traffic)(\d+)?\b|(\d{4}-\d{2}-\d{2}|\dG)))).*$, interval=600, tolerance=50, timeout=5, no-alert=true, icon-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Category_Globe.png"
+欧洲节点=NameRegex, FilterKey="^(?=.*((?i)🇪🇺|欧洲|英国|德国|法国|荷兰|意大利|西班牙|葡萄牙|瑞士|瑞典|挪威|芬兰|丹麦|波兰|奥地利|比利时|爱尔兰|捷克|匈牙利|伦敦|法兰克福|巴黎|阿姆斯特丹|马德里|苏黎世|维也纳|(\b(UK|GB|DE|FR|NL|IT|ES|CH|SE|NO|FI|DK|PL|AT|BE|IE)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$, interval=600, tolerance=50, timeout=5, no-alert=true"
 
 [Proxy Group]
-# --------------------------------
-# --------------------------------
-# 地区策略
-香港手动策略=select, 香港节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_03.png
-台湾手动策略=select, 台湾节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TW_01.png
-日本手动策略=select, 日本节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/JP_02.png
-韩国手动策略=select, 韩国节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/KR_02.png
-新国手动策略=select, 新国节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_02.png
-美国手动策略=select, 美国节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/US_02.png
-全球手动策略=select, 全球节点, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Category_Globe.png
-香港自动策略=url-test, 香港节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_03.png
-台湾自动策略=url-test, 台湾节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TW_01.png
-日本自动策略=url-test, 日本节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/JP_02.png
-韩国自动策略=url-test, 韩国节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/KR_02.png
-新国自动策略=url-test, 新国节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_02.png
-美国自动策略=url-test, 美国节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/US_02.png
-
-
-# --------------------------------
-# 服务策略（来自 fmz200，策略名已按 iKeLee 的地区自动组映射）
-人工智能=select, 费城链, 日本手动策略, 新国手动策略, 美国手动策略, 日本自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT3.png
-苹果服务=select, 费城链, DIRECT, 香港手动策略, 新国手动策略, 美国手动策略, 香港自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Apple_02.png
-谷歌服务=select, 费城链, 香港手动策略, 新国手动策略, 美国手动策略, 香港自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Google.png
-油管视频=select, 费城链, 香港手动策略, 美国手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 香港自动策略, 美国自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTube_01.png
-电报消息=select, 费城链, 香港手动策略, 新国手动策略, 美国手动策略, 日本手动策略, 香港自动策略, 新国自动策略, 美国自动策略, 日本自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Telegram_01.png
-微信消息=select, DIRECT, 香港手动策略, 台湾手动策略, 新国手动策略, 美国手动策略, 香港自动策略, 台湾自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wechat.png
-微博服务=select, 香港手动策略, 台湾手动策略, 美国手动策略, 新国手动策略, 香港自动策略, 台湾自动策略, 美国自动策略, 新国自动策略, DIRECT, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png
-# 以下服务组对应原先没有独立策略组的远程规则。首位是原来的 policy，默认出口不变。
-TikTok=select, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TikTok.png
-Speedtest=select, 全球手动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Speedtest.png
-Netflix=select, 新国手动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Netflix_01.png
-哔哩哔哩=select, 香港自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, DIRECT, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BiliBili.png
-Github=select, 香港自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/github_00.png
-Spotify=select, 新国自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png
-油管音乐=select, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTubeMusic.png
-谷歌语音=select, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Googlevoice.png
-Disney=select, 香港自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DisneyPlus.png
-Facebook=select, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/facebook.png
-Instagram=select, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Instagram.png
-Line=select, 香港自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Line_01.png
-Soul=select, 台湾自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Soul.png
-Talkatone=select, 美国自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Talkatone.png
-小红书=select, DIRECT, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png
-X=select, 美国自动策略, 费城链, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, 美国手动策略, 全球手动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png
-# --------------------------------
-# 兜底策略后备
-兜底后备策略=select, 费城链, 美国自动策略, 香港自动策略, 台湾自动策略, 日本自动策略, 韩国自动策略, 新国自动策略, 美国手动策略, 香港手动策略, 台湾手动策略, 日本手动策略, 韩国手动策略, 新国手动策略, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/FallBack.png
-
+🇭🇰 香港=select, 香港节点, 🇭🇰 香港·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_03.png
+🇭🇰 香港·自动=url-test, 香港节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_03.png
+🇺🇸 美国=select, 美国节点, 🇺🇸 美国·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/US_02.png
+🇺🇸 美国·自动=url-test, 美国节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/US_02.png
+🇯🇵 日本=select, 日本节点, 🇯🇵 日本·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/JP_02.png
+🇯🇵 日本·自动=url-test, 日本节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/JP_02.png
+🇸🇬 新加坡=select, 新国节点, 🇸🇬 新加坡·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_02.png
+🇸🇬 新加坡·自动=url-test, 新国节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_02.png
+🇹🇼 台湾=select, 台湾节点, 🇹🇼 台湾·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TW_01.png
+🇹🇼 台湾·自动=url-test, 台湾节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TW_01.png
+🇰🇷 韩国=select, 韩国节点, 🇰🇷 韩国·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/KR_02.png
+🇰🇷 韩国·自动=url-test, 韩国节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/KR_02.png
+🇪🇺 欧洲=select, 欧洲节点, 🇪🇺 欧洲·自动
+🇪🇺 欧洲·自动=url-test, 欧洲节点, interval=60, tolerance=50
+🌍 其他=select, 其他节点, 🌍 其他·自动, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Category_Globe.png
+🌍 其他·自动=url-test, 其他节点, interval=60, tolerance=50, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Category_Globe.png
+🌐 Proxies=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇭🇰 香港, 🇺🇸 美国, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, 🇪🇺 欧洲, 🌍 其他, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Category_Globe.png
+AI=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国
+Google=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国
+Facebook=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/facebook.png
+Instagram=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Instagram.png
+YouTube=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国
+Netflix=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Netflix_01.png
+Disney=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DisneyPlus.png
+Spotify=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png
+Telegram=select, 🇭🇰 香港, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国
+Bilibili=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国
+Apple=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国
+TikTok=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TikTok.png
+Github=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/github_00.png
+X=select, 🇺🇸 美国·自动, 费城链, 🇭🇰 香港·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png
+Line=select, 🇭🇰 香港·自动, 费城链, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Line_01.png
+Soul=select, 🇹🇼 台湾·自动, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Soul.png
+Talkatone=select, 🇺🇸 美国·自动, 费城链, 🇭🇰 香港·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Talkatone.png
+Speedtest=select, 🌍 其他, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Speedtest.png
+微信消息=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wechat.png
+微博服务=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png
+小红书=select, DIRECT, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png
+油管音乐=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTubeMusic.png
+谷歌语音=select, 费城链, 🇭🇰 香港·自动, 🇺🇸 美国·自动, 🇯🇵 日本·自动, 🇸🇬 新加坡·自动, 🇹🇼 台湾·自动, 🇰🇷 韩国·自动, 🇪🇺 欧洲·自动, 🌍 其他·自动, 🇺🇸 美国, 🇭🇰 香港, 🇯🇵 日本, 🇸🇬 新加坡, 🇹🇼 台湾, 🇰🇷 韩国, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Googlevoice.png
+Final=select, 🌐 Proxies, DIRECT, 费城链, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/FallBack.png
 [Rule]
 # 当配置文件中没有任何有效策略组时，Loon将使用内置的PROXY策略组
 # 当配置文件中存在有效的策略组时，内置的PROXY策略组将不再允许被调用，仅可使用用户配置的策略组
@@ -103,61 +97,61 @@ IP-CIDR, 198.18.0.1/16, DIRECT
 IP-CIDR, 198.18.0.0/15, DIRECT
 IP-CIDR6, fc00::/18, DIRECT
 # Muse / Meta AI（加到 AI 分流）
-DOMAIN-SUFFIX, muse.ai, 人工智能
-DOMAIN-SUFFIX, llama.com, 人工智能
-DOMAIN-SUFFIX, metaaivm.com, 人工智能
-DOMAIN-SUFFIX, metaaiusercontent.com, 人工智能
-DOMAIN-SUFFIX, meta.ai, 人工智能
-DOMAIN-SUFFIX, agent.meta.ai, 人工智能
-DOMAIN-SUFFIX, imagine.meta.com, 人工智能
+DOMAIN-SUFFIX, muse.ai, AI
+DOMAIN-SUFFIX, llama.com, AI
+DOMAIN-SUFFIX, metaaivm.com, AI
+DOMAIN-SUFFIX, metaaiusercontent.com, AI
+DOMAIN-SUFFIX, meta.ai, AI
+DOMAIN-SUFFIX, agent.meta.ai, AI
+DOMAIN-SUFFIX, imagine.meta.com, AI
 # AI 绘图 / 视频 / 聊天聚合 / 编程（补全，来自 AI.list 检查）
-DOMAIN-SUFFIX, midjourney.com, 人工智能
-DOMAIN-SUFFIX, runwayml.com, 人工智能
-DOMAIN-SUFFIX, leonardo.ai, 人工智能
-DOMAIN-SUFFIX, stability.ai, 人工智能
-DOMAIN-SUFFIX, ideogram.ai, 人工智能
-DOMAIN-SUFFIX, poe.com, 人工智能
-DOMAIN-SUFFIX, character.ai, 人工智能
-DOMAIN-SUFFIX, openrouter.ai, 人工智能
-DOMAIN-SUFFIX, notebooklm.google.com, 人工智能
-DOMAIN-SUFFIX, cursor.com, 人工智能
-DOMAIN, api2.cursor.sh, 人工智能
-DOMAIN-SUFFIX, windsurf.com, 人工智能
-DOMAIN-SUFFIX, codeium.com, 人工智能
-# 美国AI核心域名补全（本地规则优先于远程AI.lsr，归人工智能组管）
-DOMAIN-SUFFIX, chatgpt.com, 人工智能
-DOMAIN-SUFFIX, openai.com, 人工智能
-DOMAIN-SUFFIX, oaistatic.com, 人工智能
-DOMAIN-SUFFIX, oaiusercontent.com, 人工智能
-DOMAIN-SUFFIX, sora.com, 人工智能
-DOMAIN-SUFFIX, claude.ai, 人工智能
-DOMAIN-SUFFIX, anthropic.com, 人工智能
-DOMAIN-SUFFIX, claudeusercontent.com, 人工智能
-DOMAIN, gemini.google.com, 人工智能
-DOMAIN, aistudio.google.com, 人工智能
-DOMAIN-SUFFIX, grok.com, 人工智能
-DOMAIN-SUFFIX, x.ai, 人工智能
-DOMAIN-SUFFIX, perplexity.ai, 人工智能
-DOMAIN-SUFFIX, pplx.ai, 人工智能
-DOMAIN-SUFFIX, copilot.microsoft.com, 人工智能
-DOMAIN-SUFFIX, copilot.com, 人工智能
-DOMAIN-SUFFIX, huggingface.co, 人工智能
+DOMAIN-SUFFIX, midjourney.com, AI
+DOMAIN-SUFFIX, runwayml.com, AI
+DOMAIN-SUFFIX, leonardo.ai, AI
+DOMAIN-SUFFIX, stability.ai, AI
+DOMAIN-SUFFIX, ideogram.ai, AI
+DOMAIN-SUFFIX, poe.com, AI
+DOMAIN-SUFFIX, character.ai, AI
+DOMAIN-SUFFIX, openrouter.ai, AI
+DOMAIN-SUFFIX, notebooklm.google.com, AI
+DOMAIN-SUFFIX, cursor.com, AI
+DOMAIN, api2.cursor.sh, AI
+DOMAIN-SUFFIX, windsurf.com, AI
+DOMAIN-SUFFIX, codeium.com, AI
+# 美国AI核心域名补全（本地规则优先于远程AI.lsr，归AI组管）
+DOMAIN-SUFFIX, chatgpt.com, AI
+DOMAIN-SUFFIX, openai.com, AI
+DOMAIN-SUFFIX, oaistatic.com, AI
+DOMAIN-SUFFIX, oaiusercontent.com, AI
+DOMAIN-SUFFIX, sora.com, AI
+DOMAIN-SUFFIX, claude.ai, AI
+DOMAIN-SUFFIX, anthropic.com, AI
+DOMAIN-SUFFIX, claudeusercontent.com, AI
+DOMAIN, gemini.google.com, AI
+DOMAIN, aistudio.google.com, AI
+DOMAIN-SUFFIX, grok.com, AI
+DOMAIN-SUFFIX, x.ai, AI
+DOMAIN-SUFFIX, perplexity.ai, AI
+DOMAIN-SUFFIX, pplx.ai, AI
+DOMAIN-SUFFIX, copilot.microsoft.com, AI
+DOMAIN-SUFFIX, copilot.com, AI
+DOMAIN-SUFFIX, huggingface.co, AI
 # AI 域名补全（2026-12-12 并入分叉版的好规则）
-DOMAIN-SUFFIX, api.githubcopilot.com, 人工智能
-DOMAIN-SUFFIX, copilot-proxy.githubusercontent.com, 人工智能
-DOMAIN-SUFFIX, chat.com, 人工智能
-DOMAIN-SUFFIX, claude.com, 人工智能
-DOMAIN-SUFFIX, generativelanguage.googleapis.com, 人工智能
-DOMAIN-SUFFIX, geller-pa.googleapis.com, 人工智能
-DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com, 人工智能
-DOMAIN-SUFFIX, alkalimakersuite-pa.clients6.google.com, 人工智能
-DOMAIN-SUFFIX, robinfrontend-pa.googleapis.com, 人工智能
-DOMAIN-SUFFIX, makersuite.google.com, 人工智能
-DOMAIN-SUFFIX, ai.google.dev, 人工智能
-DOMAIN-SUFFIX, deepmind.com, 人工智能
-DOMAIN-SUFFIX, deepmind.google, 人工智能
-DOMAIN-SUFFIX, labs.google, 人工智能
-DOMAIN-SUFFIX, jules.google.com, 人工智能
+DOMAIN-SUFFIX, api.githubcopilot.com, AI
+DOMAIN-SUFFIX, copilot-proxy.githubusercontent.com, AI
+DOMAIN-SUFFIX, chat.com, AI
+DOMAIN-SUFFIX, claude.com, AI
+DOMAIN-SUFFIX, generativelanguage.googleapis.com, AI
+DOMAIN-SUFFIX, geller-pa.googleapis.com, AI
+DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com, AI
+DOMAIN-SUFFIX, alkalimakersuite-pa.clients6.google.com, AI
+DOMAIN-SUFFIX, robinfrontend-pa.googleapis.com, AI
+DOMAIN-SUFFIX, makersuite.google.com, AI
+DOMAIN-SUFFIX, ai.google.dev, AI
+DOMAIN-SUFFIX, deepmind.com, AI
+DOMAIN-SUFFIX, deepmind.google, AI
+DOMAIN-SUFFIX, labs.google, AI
+DOMAIN-SUFFIX, jules.google.com, AI
 # 服务绑定补全（2026-12-12 并入）
 DOMAIN-SUFFIX, music.youtube.com, 油管音乐
 DOMAIN-SUFFIX, voice.google.com, 谷歌语音
@@ -174,23 +168,23 @@ DOMAIN, gateway.icloud.com, 费城链
 DOMAIN, gspe1-ssl.ls.apple.com, 费城链
 # 大陆 AI 直连。
 # 本地 [Rule] 先于远程规则匹配，这里的 DIRECT 会先于 AI.list 生效。
-# 这些域名里有不少解析在境外 CDN（DeepSeek 的 CloudFront、通义 qwen.ai、MiniMax 中国站、智谱 open.bigmodel.cn、千帆、Trae 国内版等），只靠最后的 GEOIP,cn 会落到兜底后备策略。
+# 这些域名里有不少解析在境外 CDN（DeepSeek 的 CloudFront、通义 qwen.ai、MiniMax 中国站、智谱 open.bigmodel.cn、千帆、Trae 国内版等），只靠最后的 GEOIP,cn 会落到Final。
 # DeepSeek
 DOMAIN-SUFFIX, deepseek.com, DIRECT
-# Kimi / 月之暗面中国站。国际站 moonshot.ai、kimi.ai 走人工智能
+# Kimi / 月之暗面中国站。国际站 moonshot.ai、kimi.ai 走AI
 DOMAIN-SUFFIX, kimi.com, DIRECT
 DOMAIN-SUFFIX, moonshot.cn, DIRECT
-# 通义千问 / 百炼中国站。dashscope-intl、dashscope-us、香港和 coding-intl 走人工智能
+# 通义千问 / 百炼中国站。dashscope-intl、dashscope-us、香港和 coding-intl 走AI
 DOMAIN-SUFFIX, qwen.ai, DIRECT
 DOMAIN-SUFFIX, tongyi.aliyun.com, DIRECT
 DOMAIN, dashscope.aliyuncs.com, DIRECT
 # 豆包 / 火山方舟北京
 DOMAIN-SUFFIX, doubao.com, DIRECT
 DOMAIN, ark.cn-beijing.volces.com, DIRECT
-# 智谱中国站。国际站 z.ai 走人工智能
+# 智谱中国站。国际站 z.ai 走AI
 DOMAIN-SUFFIX, zhipuai.cn, DIRECT
 DOMAIN-SUFFIX, bigmodel.cn, DIRECT
-# MiniMax 中国站与海螺。国际站 minimax.io 走人工智能
+# MiniMax 中国站与海螺。国际站 minimax.io 走AI
 DOMAIN-SUFFIX, minimaxi.com, DIRECT
 DOMAIN, api.minimax.chat, DIRECT
 DOMAIN-SUFFIX, hailuoai.com, DIRECT
@@ -204,37 +198,55 @@ DOMAIN-SUFFIX, hunyuan.tencent.com, DIRECT
 # 讯飞星火
 DOMAIN-SUFFIX, xinghuo.xfyun.cn, DIRECT
 DOMAIN, spark-api.xf-yun.com, DIRECT
-# 可灵中国站。api-singapore.klingai.com 是国际站，走人工智能
+# 可灵中国站。api-singapore.klingai.com 是国际站，走AI
 DOMAIN, klingai.com, DIRECT
 DOMAIN, www.klingai.com, DIRECT
 DOMAIN, app.klingai.com, DIRECT
 DOMAIN, api.klingai.com, DIRECT
 DOMAIN, api-beijing.klingai.com, DIRECT
 DOMAIN, cdn.klingai.com, DIRECT
-# 阶跃星辰中国站。国际站 stepfun.ai 走人工智能
+# 阶跃星辰中国站。国际站 stepfun.ai 走AI
 DOMAIN-SUFFIX, stepfun.com, DIRECT
-# 硅基流动中国站。国际站 api.siliconflow.com 走人工智能
+# 硅基流动中国站。国际站 api.siliconflow.com 走AI
 DOMAIN-SUFFIX, siliconflow.cn, DIRECT
-# Trae 国内版。国际版 trae.ai、traeapi.us 走人工智能
+# Trae 国内版。国际版 trae.ai、traeapi.us 走AI
 DOMAIN-SUFFIX, trae.com.cn, DIRECT
 DOMAIN, trae-api-cn.mchost.guru, DIRECT
-FINAL, 兜底后备策略
+# ===== 字节系国内服务直连（抖音/飞书/头条等，避免被 TikTok 规则集里的 bytedance.com 捞去走代理）=====
+DOMAIN-SUFFIX, douyin.com, DIRECT
+DOMAIN-SUFFIX, iesdouyin.com, DIRECT
+DOMAIN-SUFFIX, amemv.com, DIRECT
+DOMAIN-SUFFIX, bytedance.com, DIRECT
+DOMAIN-SUFFIX, bytedance.net, DIRECT
+DOMAIN-SUFFIX, feishu.cn, DIRECT
+DOMAIN-SUFFIX, feishu.com, DIRECT
+DOMAIN-SUFFIX, toutiao.com, DIRECT
+DOMAIN-SUFFIX, snssdk.com, DIRECT
+DOMAIN-SUFFIX, zijieapi.com, DIRECT
+DOMAIN-SUFFIX, douyinpic.com, DIRECT
+DOMAIN-SUFFIX, douyincdn.com, DIRECT
+DOMAIN-SUFFIX, ixigua.com, DIRECT
+DOMAIN-SUFFIX, bytednsdoc.com, DIRECT
+DOMAIN-SUFFIX, feishucdn.com, DIRECT
+DOMAIN-SUFFIX, volces.com, DIRECT
+DOMAIN-SUFFIX, volcengine.com, DIRECT
+FINAL, Final
 
 [Remote Rule]
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/TikTok.lsr, policy=TikTok, tag=TikTok, enabled=true
-https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/AI.list, policy=人工智能, tag=AI补全, enabled=true
+https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/AI.list, policy=AI, tag=AI补全, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/SpeedtestInternational.lsr, policy=Speedtest, tag=Speedtest Intl, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/Netflix.lsr, policy=Netflix, tag=Netflix, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
 https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/rejectAd.list, policy=REJECT, tag=广告拦截合集-规则@奶思, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/WeChat/WeChat.list, policy=微信消息, tag=WeChat@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Weibo/Weibo.list, policy=微博服务, tag=Weibo@bm7, enabled=true
-https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/BiliBili/BiliBili.list, policy=哔哩哔哩, tag=哔哩哔哩@bm7, enabled=true
-https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Telegram/Telegram.list, policy=电报消息, tag=Telegram@bm7, enabled=true
+https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/BiliBili/BiliBili.list, policy=Bilibili, tag=Bilibili@bm7, enabled=true
+https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Telegram/Telegram.list, policy=Telegram, tag=Telegram@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/GitHub/GitHub.list, policy=Github, tag=Github@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Spotify/Spotify.list, policy=Spotify, tag=Spotify@bm7, enabled=true
-https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Google/Google.list, policy=谷歌服务, tag=Google@bm7, enabled=true
-https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/YouTube/YouTube.list, policy=油管视频, tag=YouTube@bm7, enabled=true
+https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Google/Google.list, policy=Google, tag=Google@bm7, enabled=true
+https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/YouTube/YouTube.list, policy=YouTube, tag=YouTube@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/YouTubeMusic/YouTubeMusic.list, policy=油管音乐, tag=YouTube Music@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/GoogleVoice/GoogleVoice.list, policy=谷歌语音, tag=Google Voice@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Disney/Disney.list, policy=Disney, tag=Disney@bm7, enabled=true
@@ -245,12 +257,19 @@ https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/Soul.list, policy=Soul
 https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/Talkatone.list, policy=Talkatone, tag=Talkatone分流, enabled=true
 https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/RedBook.list, policy=小红书, tag=小红书IP@bm7, enabled=true
 https://github.com/blackmatrix7/ios_rule_script/raw/master/rule/Loon/Twitter/Twitter.list, policy=X, tag=X@bm7, enabled=true
-https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/AppleAll.list, policy=苹果服务, tag=苹果服务@奶思, enabled=true
-https://raw.githubusercontent.com/RikkaSaiko1/clash_config/main/rules/cue.list, policy=人工智能, tag=Cue/Manus, enabled=true
+https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/AppleAll.list, policy=Apple, tag=Apple@奶思, enabled=true
+https://raw.githubusercontent.com/RikkaSaiko1/clash_config/main/rules/cue.list, policy=AI, tag=Cue/Manus, enabled=true
 https://raw.githubusercontent.com/xiaoputao3/loon-rules/main/rules/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
 # ===== 国内域名分流解析：下列域名走阿里 DoH 直查（加密、快速），其余仍走代理 DoH 防泄露 =====
+# ===== 2026-12-15 与 Surge 同步：含字节系/飞书/苹果等境外 CDN 域名的国内解析条目 =====
+*.911-gt3-rs.com = server:223.5.5.5
+*.aws-agent.biz = server:223.5.5.5
+4ugpflbfwa.sbs = server:223.5.5.5
+*.4ugpflbfwa.sbs = server:223.5.5.5
+cg8e99qhr5.sbs = server:223.5.5.5
+*.cg8e99qhr5.sbs = server:223.5.5.5
 *.cn = server:https://223.5.5.5/dns-query
 qq.com = server:https://223.5.5.5/dns-query
 *.qq.com = server:https://223.5.5.5/dns-query
@@ -392,7 +411,73 @@ csdn.net = server:https://223.5.5.5/dns-query
 *.csdn.net = server:https://223.5.5.5/dns-query
 cnblogs.com = server:https://223.5.5.5/dns-query
 *.cnblogs.com = server:https://223.5.5.5/dns-query
-
+deepseek.com = server:https://223.5.5.5/dns-query
+*.deepseek.com = server:https://223.5.5.5/dns-query
+hicloud.com = server:https://223.5.5.5/dns-query
+*.hicloud.com = server:https://223.5.5.5/dns-query
+sina.com = server:https://223.5.5.5/dns-query
+*.sina.com = server:https://223.5.5.5/dns-query
+cctv.com = server:https://223.5.5.5/dns-query
+*.cctv.com = server:https://223.5.5.5/dns-query
+mangotv.com = server:https://223.5.5.5/dns-query
+*.mangotv.com = server:https://223.5.5.5/dns-query
+oppo.com = server:https://223.5.5.5/dns-query
+*.oppo.com = server:https://223.5.5.5/dns-query
+vivo.com = server:https://223.5.5.5/dns-query
+*.vivo.com = server:https://223.5.5.5/dns-query
+honor.com = server:https://223.5.5.5/dns-query
+*.honor.com = server:https://223.5.5.5/dns-query
+unionpay.com = server:https://223.5.5.5/dns-query
+*.unionpay.com = server:https://223.5.5.5/dns-query
+icbc.com = server:https://223.5.5.5/dns-query
+*.icbc.com = server:https://223.5.5.5/dns-query
+ccb.com = server:https://223.5.5.5/dns-query
+*.ccb.com = server:https://223.5.5.5/dns-query
+abchina.com = server:https://223.5.5.5/dns-query
+*.abchina.com = server:https://223.5.5.5/dns-query
+bankcomm.com = server:https://223.5.5.5/dns-query
+*.bankcomm.com = server:https://223.5.5.5/dns-query
+feishu.com = server:https://223.5.5.5/dns-query
+*.feishu.com = server:https://223.5.5.5/dns-query
+alicdn.com = server:https://223.5.5.5/dns-query
+*.alicdn.com = server:https://223.5.5.5/dns-query
+iesdouyin.com = server:https://223.5.5.5/dns-query
+*.iesdouyin.com = server:https://223.5.5.5/dns-query
+byteimg.com = server:https://223.5.5.5/dns-query
+*.byteimg.com = server:https://223.5.5.5/dns-query
+aliyuncs.com = server:https://223.5.5.5/dns-query
+*.aliyuncs.com = server:https://223.5.5.5/dns-query
+zijieapi.com = server:https://223.5.5.5/dns-query
+*.zijieapi.com = server:https://223.5.5.5/dns-query
+douyinpic.com = server:https://223.5.5.5/dns-query
+*.douyinpic.com = server:https://223.5.5.5/dns-query
+douyincdn.com = server:https://223.5.5.5/dns-query
+*.douyincdn.com = server:https://223.5.5.5/dns-query
+ixigua.com = server:https://223.5.5.5/dns-query
+*.ixigua.com = server:https://223.5.5.5/dns-query
+bytednsdoc.com = server:https://223.5.5.5/dns-query
+*.bytednsdoc.com = server:https://223.5.5.5/dns-query
+feishucdn.com = server:https://223.5.5.5/dns-query
+*.feishucdn.com = server:https://223.5.5.5/dns-query
+volces.com = server:https://223.5.5.5/dns-query
+*.volces.com = server:https://223.5.5.5/dns-query
+volcengine.com = server:https://223.5.5.5/dns-query
+*.volcengine.com = server:https://223.5.5.5/dns-query
+xhscdn.net = server:https://223.5.5.5/dns-query
+*.xhscdn.net = server:https://223.5.5.5/dns-query
+# 苹果服务：境外服务但用国内解析拿近端 Akamai 节点（路由不变，仍走 Apple 组）
+apple.com = server:https://223.5.5.5/dns-query
+*.apple.com = server:https://223.5.5.5/dns-query
+icloud.com = server:https://223.5.5.5/dns-query
+*.icloud.com = server:https://223.5.5.5/dns-query
+icloud-content.com = server:https://223.5.5.5/dns-query
+*.icloud-content.com = server:https://223.5.5.5/dns-query
+mzstatic.com = server:https://223.5.5.5/dns-query
+*.mzstatic.com = server:https://223.5.5.5/dns-query
+apple-cloudkit.com = server:https://223.5.5.5/dns-query
+*.apple-cloudkit.com = server:https://223.5.5.5/dns-query
+cdn-apple.com = server:https://223.5.5.5/dns-query
+*.cdn-apple.com = server:https://223.5.5.5/dns-query
 [Rewrite]
 
 [Script]
@@ -401,12 +486,12 @@ cnblogs.com = server:https://223.5.5.5/dns-query
 https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=兜底后备策略, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=Final, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/TestFlightRegionUnlock.lpx, policy=DIRECT, enabled=false
-https://kelee.one/Tool/Loon/Lpx/BoxJs.lpx, policy=兜底后备策略, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx, policy=兜底后备策略, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx, policy=兜底后备策略, enabled=true
+https://kelee.one/Tool/Loon/Lpx/BoxJs.lpx, policy=Final, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx, policy=Final, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx, policy=Final, enabled=true
 
 [Mitm]
 hostname=

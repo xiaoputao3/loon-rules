@@ -201,9 +201,9 @@ DOMAIN-SUFFIX, hf.space
 DOMAIN-SUFFIX, cerebras.ai
 
 # 国外 AI 补遗（2026-12-09）
-# 这些域名原先只在已删除的 kelee AI 远程规则里。远程 AI.list 的 policy=人工智能，
-# 命中后走人工智能，不再落到 FINAL 兜底后备策略。
-# 大陆站写在两份配置的本地 [Rule]，策略 DIRECT。本文件只放走人工智能的域名。
+# 这些域名原先只在已删除的 kelee AI 远程规则里。远程 AI.list 的 policy=AI，
+# 命中后走AI，不再落到 FINAL Final。
+# 大陆站写在两份配置的本地 [Rule]，策略 DIRECT。本文件只放走AI的域名。
 # 只收专用 AI 主机，避开 Apple、通用 Google、YouTube、GitHub 和微软 365 共用域名。
 
 # OpenAI 补遗
